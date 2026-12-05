@@ -42,7 +42,7 @@
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Cryptiva.git
+   git clone https://github.com/hajar1010/Cryptiva.git
    ```
 
 2. Open the project in your preferred Java IDE.
@@ -97,7 +97,7 @@ This project aims to strengthen my understanding of:
 
 **Hajar1010**
 
-[GitHub](https://github.com/Hajar1010)
+[Author's GitHub profil](https://github.com/Hajar1010)
 
 ---
 
