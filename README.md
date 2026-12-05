@@ -27,7 +27,7 @@
 
 ## Application Preview
 
-*Screenshots of Cryptiva will be added here.*
+*Screenshots of Cryptiva will be added here soon.*
 
 ## Getting Started
 
