@@ -88,7 +88,10 @@ This project aims to strengthen my understanding of:
 
 
 ## Future plans
-SQLite storage, password hashing, AES encryption
+- SQLite storage
+- password hashing
+- AES encryption
+- better structure (lots of things are coming up)
 
 ## Author
 
