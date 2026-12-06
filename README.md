@@ -2,43 +2,68 @@
 
 **Cryptiva** is a desktop password manager built with **Java and JavaFX**. It provides a simple interface for organizing, managing, and generating passwords, with features designed to make credential management easier.
 
+##  Features
+
+###  Account Management
+- Create an account and log in using a master password.
+- Password verification during login.
+- Forgot master password interface with a confirmation-code flow.
+
+###  Password Management
+- Add, edit, view, and delete saved credentials.
+- Organize passwords into categories.
+- Mark important credentials as favorites.
+- Search and filter saved passwords.
+- View recently added credentials.
+
+###  Password Health
+- Identify weak passwords.
+- Detect reused passwords.
+- Identify potentially old passwords.
+- View an overview of password health.
+
+###  Password Generator
+- Generate random passwords using `SecureRandom`.
+- Customize password length.
+- Choose uppercase letters, lowercase letters, numbers, and symbols.
+
+###  Trash Management
+- Move deleted credentials to Trash.
+- Restore deleted credentials.
+- Permanently delete credentials.
+- Empty the Trash.
+
+###  Settings
+- Manage account and security settings.
+- Configure auto-lock preferences.
+- Enable or disable notifications.
+- Export and import encrypted vault backups.
+- Delete an account.
+
+###  User Interface
+- Dark-themed JavaFX interface.
+- Dashboard with password statistics.
+- Navigation sidebar.
+- Modal windows for password operations.
+- Keyboard shortcuts for zooming:
+  - `Ctrl +` to zoom in.
+  - `Ctrl -` to zoom out.
+  - `Ctrl 0` to reset zoom.
 
 
 ## Technologies Used
 
-- **Java 21**
-- **JavaFX** – Desktop graphical user interface
-- **SecureRandom** – Random password generation
-- **Collections and Streams** – Credential management and filtering
-- **Git & GitHub** – Version control
+- **Java** – Main programming language.
+- **JavaFX** – Desktop graphical user interface.
+- **SQLite** – Local database storage through `VaultDatabase`.
+- **JDBC** – Database connectivity.
+- **Cryptography** – Password verification, key derivation, and vault encryption through `CryptoService`.
+- **SecureRandom** – Secure random password generation.
+- **Git & GitHub** – Version control and project management.
 
 ## Application Preview
 
 *Screenshots of Cryptiva will be added here soon.*
-
-## Getting Started
-
-### Prerequisites
-
-- Java Development Kit (JDK) 21 or later
-- JavaFX SDK
-- An IDE or code editor, such as Visual Studio Code
-
-### Running the Project
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/hajar1010/Cryptiva.git
-   ```
-
-2. Open the project in your preferred Java IDE.
-
-3. Configure JavaFX in your project.
-
-4. Run the `App.java` file.
-
-## Project Structure
 
 
 ## Project Goals
@@ -61,18 +86,7 @@ This project aims to strengthen my understanding of:
 
 
 
-
-## 🛠️ Technologies Used
-
-- **Java** – Main programming language.
-- **JavaFX** – Desktop graphical user interface.
-- **SQLite** – Local database storage through `VaultDatabase`.
-- **JDBC** – Database connectivity.
-- **Cryptography** – Password verification, key derivation, and vault encryption through `CryptoService`.
-- **SecureRandom** – Secure random password generation.
-- **Git & GitHub** – Version control and project management.
-
-## 🔒 Security
+##  Security
 
 Cryptiva integrates cryptographic services to protect account authentication and saved vault data.
 
@@ -98,7 +112,7 @@ The application uses:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Cryptiva.git
+   git clone https://github.com/hajar1010/Cryptiva.git
    ```
 
 2. Open the project in Visual Studio Code.
@@ -125,19 +139,20 @@ Cryptiva/
 │       │
 │       └── resources/
 │           └── images/
-│
+│── target/
+│   └──classes
 └── README.md
 ```
 
 *The structure above illustrates the main application and supporting classes; adjust it to match the actual repository.*
 
-##  Project Goals
+## Author
 
-- Practice Java programming and Object-Oriented Programming.
-- Build a desktop application using JavaFX.
-- Work with SQLite databases and JDBC.
-- Understand password hashing and encryption.
-- Implement secure random password generation.
-- Develop an interactive, multi-screen application.
-- Practice organizing and managing a Java project.
+**Hajar1010**
+
+[Author's GitHub profil](https://github.com/Hajar1010)
+
+---
+
+*Cryptiva – Your Digital Identity, Secured.*
 
