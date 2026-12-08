@@ -141,10 +141,10 @@ Cryptiva/
 │           └── images/
 │── target/
 │   └──classes
+│── pom.xml
 └── README.md
 ```
 
-*The structure above illustrates the main application and supporting classes; adjust it to match the actual repository.*
 
 ## Author
 
