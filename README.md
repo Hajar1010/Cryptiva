@@ -141,6 +141,7 @@ Cryptiva/
 │           └── images/
 │── target/
 │   └──classes
+│── cryptiva.db
 │── pom.xml
 └── README.md
 ```
